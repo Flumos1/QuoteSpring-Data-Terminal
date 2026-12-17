@@ -1,77 +1,93 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QuoteSpring Data Terminal</title><style>:root{--bg:#07111f;--fg:#eaf2fb;--muted:#9db0c3;--panel:#10233a;--line:#28415a;--a:#54d4e8;--g:#63e6be;--o:#ffb454}html[data-theme=light]{--bg:#f6f8fc;--fg:#122033;--muted:#52647a;--panel:#fff;--line:#ccd8e6;--a:#086b87;--g:#087958}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui}.wrap{max-width:1160px;margin:auto;padding:24px}header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}.nav{display:flex;justify-content:space-between;align-items:center}.brand{font-weight:800;color:var(--fg);text-decoration:none}.brand b{color:var(--a)}button,select{background:var(--panel);border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:7px 10px}.hero{padding:55px 0 30px}h1{font-size:clamp(2.4rem,6vw,5rem);line-height:1.05}.muted{color:var(--muted)}.tag{color:var(--g);font:700 .72rem monospace;letter-spacing:.15em}.toolbar{display:flex;gap:12px;flex-wrap:wrap}.stats,.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}.stat strong{display:block;color:var(--a);font-size:1.5rem}.chart{width:100%;height:300px;background:var(--panel);border:1px solid var(--line);border-radius:10px}.line{fill:none;stroke:var(--a);stroke-width:4}.area{fill:var(--a);opacity:.12}.table{width:100%;border-collapse:collapse}.table td,.table th{text-align:left;padding:12px;border-bottom:1px solid var(--line)}.ok{color:var(--g)}@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}.line{stroke-dasharray:900;animation:draw 2s ease both}@media(max-width:700px){.stats,.grid{grid-template-columns:1fr 1fr}.table{font-size:.85rem}}
-a{color:var(--a)}.nav{flex-wrap:wrap;gap:12px}header{position:static}.card{overflow:auto}button{cursor:pointer}button[aria-pressed=true]{border-color:var(--a);color:var(--a)}html[data-theme=light]{--o:#985209}</style><style>.ecosystem{position:sticky;top:0;z-index:20;display:flex;gap:6px;align-items:center;overflow:auto;padding:9px max(14px,calc((100% - 1160px)/2));background:rgba(4,12,24,.94);border-bottom:1px solid #2b4965;backdrop-filter:blur(14px);white-space:nowrap}.ecosystem a{padding:6px 10px;border:1px solid #31516d;border-radius:999px;color:#b9d8eb;text-decoration:none;font:600 11px system-ui;transition:transform .2s,background .2s,color .2s}.ecosystem a:hover{transform:translateY(-2px);background:#164565;color:#fff}.motion-badge{position:fixed;right:16px;bottom:16px;z-index:30;padding:8px 11px;border:1px solid #55e6ad;border-radius:999px;background:#071b1aee;color:#8ff5d0;font:700 10px ui-monospace;box-shadow:0 0 18px #55e6ad66;animation:badgePulse 1.4s ease-in-out infinite}.motion-badge i{display:inline-block;width:7px;height:7px;margin-right:6px;border-radius:50%;background:#55e6ad;box-shadow:0 0 12px #55e6ad;animation:dotPulse 1s infinite}.ecosystem:after{content:"";position:absolute;left:-20%;bottom:0;width:20%;height:2px;background:linear-gradient(90deg,transparent,#55e6ad,transparent);animation:scan 3s linear infinite}@keyframes badgePulse{50%{transform:scale(1.05);box-shadow:0 0 28px #55e6adaa}}@keyframes dotPulse{50%{transform:scale(1.8);opacity:.45}}@keyframes scan{to{left:100%}}@media(max-width:700px){.ecosystem a{font-size:10px;padding:5px 8px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}</style></head><body><nav class="ecosystem" aria-label="Research ecosystem"><a href="https://flumos1.github.io/Research-Systems/">Портал</a><a href="https://flumos1.github.io/MLO-site/">ИВМ</a><a href="https://flumos1.github.io/Word-economic-model-/">AMFE</a><a href="https://flumos1.github.io/DREAM-site/">DREAM</a><a href="https://flumos1.github.io/QuoteSpring/">QuoteSpring</a><a href="https://flumos1.github.io/QuoteSpring-Data-Terminal/">Data Terminal</a><a href="https://flumos1.github.io/Data-Catalog/">Data Catalog</a><a href="https://flumos1.github.io/MLO-Conflict-Map/">Conflict Map</a></nav><header><div class="wrap nav"><a class="brand" href="./">QuoteSpring <b>DATA TERMINAL</b></a><div><button id="lang">RU</button><button id="theme" aria-label="Сменить тему / Switch theme">☼/☾</button></div></div></header><main class="wrap">
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QuoteSpring Data Terminal</title><style>:root{--bg:#07111f;--fg:#eaf2fb;--muted:#9db0c3;--panel:#10233a;--line:#28415a;--a:#54d4e8;--g:#63e6be;--o:#ffb454}html[data-theme=light]{--bg:#f6f8fc;--fg:#122033;--muted:#52647a;--panel:#fff;--line:#ccd8e6;--a:#086b87;--g:#087958}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui}.wrap{max-width:1160px;margin:auto;padding:24px}header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}.nav{display:flex;justify-content:space-between;align-items:center}.brand{font-weight:800;color:var(--fg);text-decoration:none}.brand b{color:var(--a)}button,select{background:var(--panel);border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:7px 10px}.hero{padding:55px 0 30px}h1{font-size:clamp(2.4rem,6vw,5rem);line-height:1.05}.muted{color:var(--muted)}.tag{color:var(--g);font:700 .72rem monospace;letter-spacing:.15em}.toolbar{display:flex;gap:12px;flex-wrap:wrap}.stats,.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}.stat strong{display:block;color:var(--a);font-size:1.5rem}.chart{width:100%;height:300px;background:var(--panel);border:1px solid var(--line);border-radius:10px}.line{fill:none;stroke:var(--a);stroke-width:4}.area{fill:var(--a);opacity:.12}.table{width:100%;border-collapse:collapse}.table td,.table th{text-align:left;padding:12px;border-bottom:1px solid var(--line)}.ok{color:var(--g)}@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}.line{stroke-dasharray:900;animation:draw 2s ease both}@media(max-width:700px){.stats,.grid{grid-template-columns:1fr 1fr}.table{font-size:.85rem}}
+a{color:var(--a)}.nav{flex-wrap:wrap;gap:12px}header{position:static}.card{overflow:auto}button{cursor:pointer}button[aria-pressed=true]{border-color:var(--a);color:var(--a)}html[data-theme=light]{--o:#985209}</style><style>.ecosystem{position:sticky;top:0;z-index:20;display:flex;gap:6px;align-items:center;overflow:auto;padding:9px max(14px,calc((100% - 1160px)/2));background:rgba(4,12,24,.94);border-bottom:1px solid #2b4965;backdrop-filter:blur(14px);white-space:nowrap}.ecosystem a{padding:6px 10px;border:1px solid #31516d;border-radius:999px;color:#b9d8eb;text-decoration:none;font:600 11px system-ui;transition:transform .2s,background .2s,color .2s}.ecosystem a:hover{transform:translateY(-2px);background:#164565;color:#fff}.motion-badge{position:fixed;right:16px;bottom:16px;z-index:30;padding:8px 11px;border:1px solid #55e6ad;border-radius:999px;background:#071b1aee;color:#8ff5d0;font:700 10px ui-monospace;box-shadow:0 0 18px #55e6ad66;animation:badgePulse 1.4s ease-in-out infinite}.motion-badge i{display:inline-block;width:7px;height:7px;margin-right:6px;border-radius:50%;background:#55e6ad;box-shadow:0 0 12px #55e6ad;animation:dotPulse 1s infinite}.ecosystem:after{content:"";position:absolute;left:-20%;bottom:0;width:20%;height:2px;background:linear-gradient(90deg,transparent,#55e6ad,transparent);animation:scan 3s linear infinite}@keyframes badgePulse{50%{transform:scale(1.05);box-shadow:0 0 28px #55e6adaa}}@keyframes dotPulse{50%{transform:scale(1.8);opacity:.45}}@keyframes scan{to{left:100%}}@media(max-width:700px){.ecosystem a{font-size:10px;padding:5px 8px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}</style><style>
+.hero{padding:24px 0 10px}.tag{letter-spacing:.08em;margin:0}
+h1{font-size:clamp(1.9rem,4vw,3.3rem);margin:.35em 0}
+.toolbar{align-items:center}.toolbar label{display:flex;align-items:center;gap:8px}
+button,select{font:inherit;max-width:100%}progress{accent-color:var(--a);width:7em}
+#warning{border-left:3px solid var(--g);padding-left:1rem;font-size:.95rem}
+#warning.history{border-color:var(--o)}.stat strong{font-size:1.25rem}.stat{min-width:0}
+h2{margin:.2em 0;font-size:1.25rem}.history{color:var(--o)}.table small{display:block;font:12px monospace}
+@media(max-width:700px){.wrap{padding:15px}.stat{padding:12px}.toolbar label{flex-wrap:wrap}.stats{gap:8px}.stat strong{font-size:1.05rem}}
+</style></head><body><nav class="ecosystem" aria-label="Research ecosystem"><a href="https://flumos1.github.io/Research-Systems/">Портал</a><a href="https://flumos1.github.io/MLO-site/">ИВМ</a><a href="https://flumos1.github.io/Word-economic-model-/">AMFE</a><a href="https://flumos1.github.io/DREAM-site/">DREAM</a><a href="https://flumos1.github.io/QuoteSpring/">QuoteSpring</a><a href="https://flumos1.github.io/QuoteSpring-Data-Terminal/">Data Terminal</a><a href="https://flumos1.github.io/Data-Catalog/">Data Catalog</a><a href="https://flumos1.github.io/MLO-Conflict-Map/">Conflict Map</a></nav><header><div class="wrap nav"><a class="brand" href="./">QuoteSpring <b>DATA TERMINAL</b></a><div><button id="lang">RU</button><button id="theme" aria-label="Сменить тему / Switch theme">☼/☾</button></div></div></header><main class="wrap">
 <section class="hero">
-<p class="tag">QUOTESPRING · PUBLIC SNAPSHOT · 2026-12-10 11:56 UTC</p>
-<h1>Market data by source</h1>
-<p id="lead" class="muted">This local view shows record counts from the published feed index. Research use only.</p>
-<p id="warning" role="note" style="border-left:3px solid var(--o);padding-left:1rem">Integrity review pending. The API index and data manifest report different SHA-256 hashes for all five files. WBTC/USDC records in crypto.jsonl need reconciliation. Do not treat these counts as verified prices.</p>
+<p class="tag" id="tag"></p>
+<h1 id="title">Рыночные данные по источникам</h1>
+<p id="lead" class="muted"></p>
+<p id="warning" role="status"></p>
 </section>
 <div class="toolbar">
-<label>Asset <select id="asset"><option value="">All assets</option></select></label>
-<button id="reset">Reset filter</button>
-<a href="https://flumos1.github.io/QuoteSpring/data/public/api/index.json">JSON manifest ↗</a>
+<label><span id="snapshotLabel">Снимок</span> <select id="snapshot"></select></label>
+<label><span id="assetLabel">Группа</span> <select id="asset"></select></label>
+<button id="reset">Сбросить фильтр</button>
 </div>
 <section class="stats" aria-live="polite">
-<div class="stat"><span class="muted">Records shown</span><strong id="records">—</strong></div>
-<div class="stat"><span class="muted">Files shown</span><strong id="files">—</strong></div>
-<div class="stat"><span class="muted">Feed licence</span><strong>CC0-1.0</strong></div>
-<div class="stat"><span class="muted">Feed schema</span><strong>v1</strong></div>
+<div class="stat"><span id="recordLabel" class="muted"></span><strong id="records">—</strong></div>
+<div class="stat"><span id="fileLabel" class="muted"></span><strong id="files">—</strong></div>
+<div class="stat"><span id="hashLabel" class="muted"></span><strong id="hashes">—</strong></div>
+<div class="stat"><span id="licenseLabel" class="muted"></span><strong id="license">—</strong></div>
 </section>
 <section class="card">
-<h2>Provenance register</h2>
+<h2 id="register"></h2>
 <table class="table">
-<thead><tr><th>File</th><th>Source</th><th>Records</th><th>Share of snapshot</th><th>Source terms from index</th></tr></thead>
+<thead><tr><th id="fileHead"></th><th id="sourceHead"></th><th id="countHead"></th><th id="shareHead"></th><th id="termsHead"></th></tr></thead>
 <tbody id="rows"></tbody></table>
-<p class="muted">The bars show each file’s share of the full record count. Source terms are listed separately from the compilation licence.</p>
+<p class="muted" id="footer"></p>
 </section>
+<noscript>Для выбора локального снимка включите JavaScript.</noscript>
 </main>
+<script src="snapshots.js"></script>
 <script>
-const data=[
-  {
-    "name": "crypto.jsonl",
-    "source": "Ethereum Uniswap V3",
-    "records": 34,
-    "license": "public blockchain data"
-  },
-  {
-    "name": "us_insiders.jsonl",
-    "source": "SEC EDGAR Form 4",
-    "records": 20,
-    "license": "public domain (US government work)"
-  },
-  {
-    "name": "metals.jsonl",
-    "source": "World Bank Pink Sheet",
-    "records": 10,
-    "license": "CC BY 4.0"
-  },
-  {
-    "name": "fx.jsonl",
-    "source": "Federal Reserve H.10",
-    "records": 7,
-    "license": "public domain (US government work)"
-  },
-  {
-    "name": "bonds.jsonl",
-    "source": "US Treasury Daily Par Yield Curve",
-    "records": 1175,
-    "license": "public domain (US government work)"
-  }
-];
-const get=id=>document.getElementById(id);
-const total=data.reduce((n,r)=>n+r.records,0);
-const picker=get('asset');
-for(const row of data) picker.add(new Option(row.name.replace('.jsonl',''),row.name));
+const el = id => document.getElementById(id);
+let ru = true;
+const t = (a, b) => ru ? a : b;
+const view = el('snapshot'), picker = el('asset');
+const fmt = n => n.toLocaleString(t('ru-RU', 'en-US'));
+const label = {
+  title:['Рыночные данные по источникам','Market data by source'],
+  snapshotLabel:['Снимок','Snapshot'], assetLabel:['Группа','Group'],
+  reset:['Сбросить фильтр','Reset filter'], recordLabel:['Записей в выборке','Records shown'],
+  fileLabel:['Файлов в выборке','Files shown'], hashLabel:['SHA-256 совпало','Matching SHA-256'],
+  licenseLabel:['Лицензия сборки','Feed licence'], register:['Состав снимка','Snapshot contents'],
+  fileHead:['Файл и хеш API','File and API hash'], sourceHead:['Источник','Source'],
+  countHead:['Записи','Records'], shareHead:['Доля снимка','Snapshot share'],
+  termsHead:['Условия источника','Source terms'],
+  footer:['Доли рассчитаны от полного снимка. Хеши сверяются с обоими манифестами и байтами файла при сборке. Наведите курсор на префикс, чтобы увидеть полный SHA-256.','Shares use the full snapshot. Both manifests and file bytes are checked at build time. Hover over each prefix to see the full SHA-256.']
+};
+function refreshControls(){
+  const id=view.value, group=picker.value;
+  document.documentElement.lang=t('ru','en');
+  el('lang').textContent=t('EN','RU');
+  for(const [name, pair] of Object.entries(label)) el(name).textContent=t(...pair);
+  view.replaceChildren();
+  for(const s of snapshots) view.add(new Option(s.historical?t('Архив · ','Archive · ')+s.updated.slice(0,10):t('Локальный · ','Local · ')+s.id,s.id));
+  if(id) view.value=id;
+  picker.replaceChildren(new Option(t('Все группы','All groups'),''));
+  for(const row of snapshots[view.selectedIndex].files) picker.add(new Option(row.name.replace('.jsonl',''),row.name));
+  picker.value=group;
+  render();
+}
 function render(){
+  const s=snapshots[view.selectedIndex];
+  const data=s.files, total=data.reduce((n,r)=>n+r.records,0);
+  el('tag').textContent='QUOTESPRING · RESEARCH_ONLY · '+new Date(s.updated).toISOString().slice(0,16).replace('T',' ')+' UTC';
+  el('lead').textContent=s.historical?t('Исходный снимок для сравнения. Данные сохранены без исправлений.','Historical snapshot for comparison. Original data retained.'):t('Локальная проверка целостности пройдена. Публикация этой версии во внешнем сервисе не подтверждена.','Local integrity checks passed. External publication of this version has not been confirmed.');
+  el('warning').classList.toggle('history',s.historical);
+  el('warning').textContent=s.historical?t('В архиве расходятся SHA-256 и есть конфликт цен WBTC/USDC. Не используйте эти данные для расчёта риска.','Archive hashes disagree and WBTC/USDC prices conflict. Do not use this snapshot for risk calculations.'):t('Только для исследований. В криптоданных указано время блока. Момент доступности котировки неизвестен, поэтому историческая проверка прогнозов исключена.','Research only. Crypto timestamps refer to blocks. Quote availability is unknown, so the data cannot support point-in-time backtests.');
   const rows=data.filter(r=>!picker.value||picker.value===r.name);
-  get('records').textContent=rows.reduce((n,r)=>n+r.records,0).toLocaleString('en-US');
-  get('files').textContent=rows.length;
-  get('rows').replaceChildren();
+  el('records').textContent=fmt(rows.reduce((n,r)=>n+r.records,0));
+  el('files').textContent=rows.length;
+  el('hashes').textContent=rows.filter(r=>r.matched).length+' / '+rows.length;
+  el('hashes').classList.toggle('history',s.historical);
+  el('license').textContent=s.license;
+  el('rows').replaceChildren();
   for(const row of rows){
-    const tr=get('rows').insertRow();
-    for(const value of [row.name,row.source,row.records.toLocaleString('en-US')])tr.insertCell().textContent=value;
-    const cell=tr.insertCell();
-    const bar=document.createElement('progress');
+    const tr=el('rows').insertRow(), name=tr.insertCell(), hash=document.createElement('small');
+    hash.title=row.sha256;
+    hash.className=row.matched?'ok':'history';
+    hash.textContent=(row.matched?'✓ ':'! ')+row.sha256.slice(0,12)+'…';
+    name.append(row.name,hash);
+    for(const value of [row.source,fmt(row.records)])tr.insertCell().textContent=value;
+    const cell=tr.insertCell(), bar=document.createElement('progress');
     bar.value=row.records;
     bar.max=total;
     bar.setAttribute('aria-label',row.name);
@@ -79,22 +95,15 @@ function render(){
     tr.insertCell().textContent=row.license;
   }
 }
+view.onchange=refreshControls;
 picker.onchange=render;
-get('reset').onclick=()=>{picker.value='';render()};
-render();
-const title=document.querySelector('h1');
-const en=[title.textContent,get('lead').textContent,get('warning').textContent];
-const ru=['Рыночные данные по источникам','Локальный срез показывает количество записей из опубликованного реестра. Только для исследований.','Проверка целостности не завершена. У пяти файлов расходятся SHA-256 в API и манифесте. Записи WBTC/USDC в crypto.jsonl требуют сверки. Количество записей не подтверждает достоверность цен.'];
-get('lang').textContent='RU · Обзор';
-get('lang').onclick=()=>{
-  const russian=title.lang!=='ru';
-  [title,get('lead'),get('warning')].forEach((node,i)=>{node.textContent=(russian?ru:en)[i];node.lang=russian?'ru':'en'});
-  get('lang').textContent=russian?'EN · Summary':'RU · Обзор';
-};
-get('theme').onclick=()=>{
+el('reset').onclick=()=>{picker.value='';render()};
+el('lang').onclick=()=>{ru=!ru;refreshControls()};
+el('theme').onclick=()=>{
   const root=document.documentElement;
   root.dataset.theme=root.dataset.theme==='light'?'dark':'light';
-  localStorage.qsTheme=root.dataset.theme;
+  try { localStorage.qsTheme=root.dataset.theme; } catch {}
 };
-document.documentElement.dataset.theme=localStorage.qsTheme||'dark';
+try { document.documentElement.dataset.theme=localStorage.qsTheme||'dark'; } catch {}
+refreshControls();
 </script></body></html>
